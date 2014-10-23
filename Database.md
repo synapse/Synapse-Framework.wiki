@@ -1,5 +1,3 @@
-# Database
-
 The database object can be accessed from anywhere via:
 
 ```php
