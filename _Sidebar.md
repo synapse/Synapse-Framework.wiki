@@ -1,3 +1,0 @@
-* Running Queries
-* Insert
-* Update
