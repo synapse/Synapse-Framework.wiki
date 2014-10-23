@@ -62,3 +62,35 @@ $item->col1 = 'value1';
 $item->col2 = 'value2';
 $db->insertObject("#__mytable", $item, 'id');
 ```
+
+***
+### Update
+Updating a record can be done in several ways
+
+**Old style query**
+```php
+$db = $this->getDBO();
+$query = "UPDATE #__mytable SET col1 = 'value1', col2 = 'value2'";
+$db->setQuery($query);
+$db->execute();
+```
+
+**Query object**
+```php
+$db = $this->getDBO();
+$query = $db->getQuery(true);
+$query->update("#__mytable")
+    ->set("col1 = 'value1'")
+    ->set("col2 = ".$db->quote('value2'); // in this case the value is escaped and quoted
+$db->setQuery($query);
+$db->execute();
+```
+
+**PHP object**
+```php
+$db = $this->getDBO();
+$item = new stdClass();
+$item->col1 = 'value1';
+$item->col2 = 'value2';
+$db->updateObject("#__mytable", $item, 'id');
+```
