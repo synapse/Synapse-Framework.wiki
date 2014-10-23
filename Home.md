@@ -3,7 +3,7 @@
 
 1. Installation
 2. Components
-	* Database
+	* [Database](https://github.com/synapse/Synapse-MVC/wiki/Database)
 	* Controllers
 	* Models
 	* Views
