@@ -10,6 +10,8 @@
 	* Snippets
 	* Middlewares
 	* Modules
+	* Forms
 	* Plugins
 	* Language
+
  3. How To's
