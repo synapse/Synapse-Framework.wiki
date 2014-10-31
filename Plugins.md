@@ -27,3 +27,15 @@ class Myplugin extends Plugin {
 ***
 
 ### Executing a plugin
+From anywhere inside your application call the following method
+
+```php
+App::trigger('someEvent', array(&$param1, &$param2, &$param3, ...));
+```
+
+or the short version
+
+```php
+_trigger('someEvent', array(&$param1, &$param2, &$param3, ...));
+_hook('someEvent', array(&$param1, &$param2, &$param3, ...));
+```
