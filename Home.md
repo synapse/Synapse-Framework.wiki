@@ -8,7 +8,7 @@
  * [Models](https://github.com/synapse/Synapse-MVC/wiki/Models)
  * Views
  * Snippets
- * Middlewares
+ * [Middlewares](https://github.com/synapse/Synapse-MVC/wiki/Middlewares)
  * Modules
  * Forms
  * Plugins
