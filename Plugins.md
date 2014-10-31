@@ -7,6 +7,22 @@ Plugins are event called actions. Every plugin should contain a list of events t
 ***
 
 ### Creating a plugin
+To create a plugin create a php file inside the 'plugins' folder in your app folder.
+```php
+<?php defined('_INIT') or die;
+
+class Myplugin extends Plugin {
+
+	public static $events = array(
+		"someEvent" => "someMethod"
+	);
+
+	public static function someMethod(&$param1, &$param2, &$param3)
+	{
+                
+	}
+}
+```
 
 ***
 
