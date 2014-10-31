@@ -45,7 +45,7 @@ $router->get('/', 'Main', 'MyLoginMiddleware.checkLogin');
 ***
 
 ### Creating a new middleware
-The middleware class extend the [Controller](https://github.com/synapse/Synapse-MVC/wiki/Controllers) class so it inherits all methods and properties. To create a middleware create a php file inside the 'middlewares' folder in your app folder.
+The middleware class extend the [Controller](https://github.com/synapse/Synapse-MVC/wiki/Controllers) class so it inherits all methods and properties from it. To create a middleware create a php file inside the 'middlewares' folder in your app folder.
 
 ```php
 <?php defined('_INIT') or die;
