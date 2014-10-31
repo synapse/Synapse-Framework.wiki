@@ -11,6 +11,6 @@
  * [Middlewares](https://github.com/synapse/Synapse-MVC/wiki/Middlewares)
  * Modules
  * Forms
- * Plugins
+ * (Plugins)[https://github.com/synapse/Synapse-MVC/wiki/Plugins]
  * Language
 3. How To's
