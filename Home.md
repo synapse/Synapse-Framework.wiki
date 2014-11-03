@@ -13,4 +13,6 @@
  * Forms
  * [Plugins](https://github.com/synapse/Synapse-MVC/wiki/Plugins)
  * Language
-3. How To's
+3. App folder structure
+4. Module folder structure
+5. How To's
