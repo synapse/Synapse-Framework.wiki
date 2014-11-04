@@ -13,7 +13,7 @@ To create a plugin create a php file inside the 'plugins' folder in your app fol
 ```php
 <?php defined('_INIT') or die;
 
-class Myplugin extends Plugin {
+class MypluginPlugin extends Plugin {
 
 	public static $events = array(
 		"someEvent" => "someMethod"
