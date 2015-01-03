@@ -17,3 +17,4 @@
 4. Module folder structure
 5. How To's
  * Creating a module
+ * Creating a CLI application
