@@ -1,13 +1,16 @@
 The database object can be accessed from anywhere via:
 
 ```php
-$db = App::getInstance()->getDBO()
+$db = App::getInstance()->getDBO();
 ```
 or
 ```php
-$db = App::getDBO()
+$db = App::getDBO();
 ```
-
+or inside a model like so
+```php
+$db = $this->getDBO();
+```
 ***
 
 ### Running Queries
